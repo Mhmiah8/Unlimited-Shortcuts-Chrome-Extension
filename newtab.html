@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Chrome Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="header">
+    <div class="top-links">
+      <a href="https://mail.google.com/" class="shortcut">Gmail</a>
+      <a href="https://www.google.com/imghp" class="shortcut">Images</a>
+    </div>
+  </div>
+  <div class="container">
+    <img class="logo" src="images/google-logo-9831-removebg-preview.png" alt="Google Chrome">
+    <input class="search-bar" id="search-bar" type="text" placeholder="Search or type URL" autofocus>
+    <div class="shortcuts" id="shortcuts"></div>
+    <button id="add-shortcut-btn">Add Shortcut</button>
+  </div>
+  <div id="shortcut-form" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Add/Edit Shortcut</h2>
+      <form id="shortcut-form-content">
+        <label for="shortcut-name">Name:</label>
+        <input type="text" id="shortcut-name" name="shortcut-name" required>
+        <label for="shortcut-url">URL:</label>
+        <input type="text" id="shortcut-url" name="shortcut-url" required>
+        <button type="submit">Save</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
